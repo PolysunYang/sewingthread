@@ -1,0 +1,21 @@
+# Local temporary / tooling files
+_edgeprofile*/
+_ep-*/
+_shot*.png
+_crop*.png
+_v_*.png
+_verify_*.html
+_origin_home.html
+_logo_check.png
+_logo_online.png
+_edge_logo*/
+_edge_slide*/
+_edge_dom*/
+_edge_win*/
+_hero_candidates.png
+_hero_slide*.png
+_hero_win.png
+_dom*.txt
+_dom*.html
+_gen_data.py
+products_raw.json
